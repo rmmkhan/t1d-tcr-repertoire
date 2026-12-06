@@ -1,0 +1,14 @@
+# Python packages required by this pipeline.
+# Install with:  pip install -r requirements.txt
+#
+# Minimum versions are given rather than exact pins: the analysis uses only
+# long-stable APIs from each package, and exact pins would make the pipeline
+# harder to run on a managed platform such as CoCalc. Versions used to
+# produce the published results are noted in the README.
+
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
+openpyxl>=3.1
